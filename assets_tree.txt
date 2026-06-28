@@ -1,0 +1,13 @@
+assets/backgrounds/about.jpg
+assets/backgrounds/home.jpg
+assets/backgrounds/profile.jpg
+assets/backgrounds/settings.jpg
+assets/backgrounds/welcome.jpg
+assets/icon/app_icon.png
+assets/illustrations/empty.png
+assets/illustrations/profile.jpg
+assets/images/about.jpg
+assets/images/home.jpg
+assets/images/profile.jpg
+assets/images/settings.jpg
+assets/images/welcome.jpg
